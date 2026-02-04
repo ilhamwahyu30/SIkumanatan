@@ -42,6 +42,10 @@
                 <th>Keperluan</th>
                 <td>{{ $surat->keperluan }}</td>
             </tr>
+            <tr>
+                <th>Tanggal Pengajuan</th>
+                <td>{{ \Carbon\Carbon::parse($surat->tanggal_pengajuan)->format('d-m-Y') }}</td>
+            </tr>
         </table>
 
         <form action="{{ route('admin.surat_tidak_mampu.store_surat', $surat->id) }}" method="POST">

@@ -16,7 +16,8 @@ return new class extends Migration {
             $table->text('keperluan');
             $table->string('status')->default('Menunggu Verifikasi');
             $table->text('alasan_tolak')->nullable();
-            
+            $table->date('tanggal_pengajuan');
+
             $table->timestamps();
         });
     }

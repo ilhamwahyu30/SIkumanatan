@@ -5,6 +5,7 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
+
 class SuratTidakMampu extends Model
 {
     use HasFactory;
@@ -16,6 +17,7 @@ class SuratTidakMampu extends Model
         'foto_kk',
         'foto_pengantar',
         'keperluan',
+        'tanggal_pengajuan',
         'tanggal_surat',
         'status',
         'alasan_tolak'

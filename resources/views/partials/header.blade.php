@@ -5,7 +5,7 @@
             <div class="row">
                 <div class="col-lg-6 col-xl-5">
                     <div class="text-container">
-                        <h1> E-surat Kelurahan Desa Kumantan</h1>
+                        <h1> E-surat Desa Kumantan</h1>
                         <p class="p-large" style="font-style: italic;">
                             ~Buat urusan Surat Menyurat dan pelayanan Kelurahan Desa Kumantan lebih mudah dengan interaksi digital pelayanan Desa dan warga</p>                          
                         {{-- <a class="btn-solid-lg page-scroll" href="sign-up.html">SIGN UP</a> --}}
@@ -14,7 +14,7 @@
                 <div class="col-lg-1 col-xl-7">
                     <div class="image-container">
                         <div class="img-wrapper">
-                            <img class="img-fluid" src="{{ asset('fn/images/logooo.png') }}" alt="alternative" style="width: 550px; height: 550px; object-fit: cover; border-radius: 5%;">
+                            <img class="img-fluid" src="{{ asset('fn/images/logoo.png') }}" alt="alternative" style="width: 550px; height: 550px; object-fit: cover; border-radius: 5%;">
 
                         </div> <!-- end of img-wrapper -->
                     </div> <!-- end of image-container -->

@@ -111,8 +111,24 @@
                     {{-- Agama --}}
                     <div class="form-group">
                         <label for="agama">Agama</label>
-                        <input type="text" name="agama" id="agama" class="form-control @error('agama') is-invalid @enderror"
-                            value="{{ old('agama') }}" placeholder="Masukkan Agama">
+                        <select name="agama" id="agama" class="form-control @error('agama') is-invalid @enderror">
+                            <option value="" disabled {{ old('agama', $user->agama ?? '') == '' ? 'selected' : '' }}>-- Pilih
+                                Agama --</option>
+                            <option value="Islam" {{ old('agama', $user->agama ?? '') == 'Islam' ? 'selected' : '' }}>Islam
+                            </option>
+                            <option value="Kristen" {{ old('agama', $user->agama ?? '') == 'Kristen' ? 'selected' : '' }}>
+                                Kristen</option>
+                            <option value="Katolik" {{ old('agama', $user->agama ?? '') == 'Katolik' ? 'selected' : '' }}>
+                                Katolik</option>
+                            <option value="Hindu" {{ old('agama', $user->agama ?? '') == 'Hindu' ? 'selected' : '' }}>Hindu
+                            </option>
+                            <option value="Buddha" {{ old('agama', $user->agama ?? '') == 'Buddha' ? 'selected' : '' }}>Buddha
+                            </option>
+                            <option value="Konghucu" {{ old('agama', $user->agama ?? '') == 'Konghucu' ? 'selected' : '' }}>
+                                Konghucu</option>
+                            <option value="Lainnya" {{ old('agama', $user->agama ?? '') == 'Lainnya' ? 'selected' : '' }}>
+                                Lainnya</option>
+                        </select>
                         @error('agama')
                             <div class="invalid-feedback">{{ $message }}</div>
                         @enderror

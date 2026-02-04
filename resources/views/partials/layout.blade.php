@@ -61,8 +61,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
-                    <p class="p-small">Copyright © 2020 <a href="{{asset('fn/https://inovatik.com')}}">Template by Inovatik</a><br>
-                        Distributed By <a href="{{asset('fn/https://themewagon.com')}}" target="_blank">ThemeWagon</a>
+                    <p class="p-small">Copyright © 2025 <a href="{{asset('fn/https://inovatik.com')}}">DESA KUMANTAN </a><br>
+                        KEC.BANGKINANG KOTA, <a href="{{asset('fn/https://themewagon.com')}}" target="_blank">KAB.KAMPAR</a>
                     </p>
                 </div> <!-- end of col -->
             </div> <!-- enf of row -->

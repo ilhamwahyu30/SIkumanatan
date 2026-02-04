@@ -12,9 +12,8 @@ return new class extends Migration
     public function up(): void
     {
         Schema::table('surat_keluar', function (Blueprint $table) {
-    $table->string('qr_code')->nullable();
-});
-
+            $table->text('alasan_tolak')->nullable()->after('status');
+        });
     }
 
     /**

@@ -32,14 +32,6 @@ class BuatsuratController extends Controller
         $ktpName = time().'.'.$request->ktp->extension();
         $request->ktp->move(public_path('uploads/ktp'), $ktpName);
 
-        // Simpan ke database (contoh tanpa model)
-        // Bisa pakai DB::table atau model kalau sudah siap model-nya
-
-        // Contoh pakai model Surat
-        // Surat::create([
-        //     'jenis_surat' => $request->jenis_surat,
-        //     ...
-        // ]);
 
         // Redirect + kirim flash message
         return redirect()->route('Buatsurat')->with('message', 'Data surat berhasil disimpan!');

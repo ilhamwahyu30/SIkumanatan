@@ -94,7 +94,7 @@
     <div class="line"></div>
 
     <p class="judul-surat">SURAT KETERANGAN TIDAK MAMPU</p>
-    <p class="nomor-surat">Nomor : {{ $no_surat }}</p>
+    <p class="nomor-surat">Nomor : {{ $surat->no_surat }}</p>
 
     <div class="isi">
         <p>Yang bertanda tangan di bawah ini :</p>
@@ -113,31 +113,31 @@
         <table>
             <tr>
                 <td style="width: 35%">Nama</td>
-                <td>: {{ $nama }}</td>
+                <td>: {{ $surat->nama }}</td>
             </tr>
             <tr>
                 <td>Jenis Kelamin</td>
-                <td>: {{ $jenis_kelamin }}</td>
+                <td>: {{ $surat->jenis_kelamin }}</td>
             </tr>
             <tr>
                 <td>Tempat / Tgl Lahir</td>
-                <td>: {{ $tempat_lahir }} / {{ $tanggal_lahir }}</td>
+                <td>: {{ $surat->tempat_lahir }} / {{ $surat->tanggal_lahir }}</td>
             </tr>
             <tr>
                 <td>Bangsa / Agama</td>
-                <td>: Indonesia / {{ $agama }}</td>
+                <td>: Indonesia / {{ $surat->agama }}</td>
             </tr>
             <tr>
                 <td>Pekerjaan</td>
-                <td>: {{ $jenis_pekerjaan }}</td>
+                <td>: {{ $surat->jenis_pekerjaan }}</td>
             </tr>
             <tr>
                 <td>Alamat</td>
-                <td>: {{ $alamat }}</td>
+                <td>: {{ $surat->alamat }}</td>
             </tr>
             <tr>
                 <td>NIK</td>
-                <td>: {{ $nik }}</td>
+                <td>: {{ $surat->nik }}</td>
             </tr>
         </table>
 
@@ -145,17 +145,24 @@
             Bangkinang Kota Kabupaten Kampar dan ianya benar tergolong kepada <b>TIDAK MAMPU</b>.</p>
 
         <p>Surat keterangan ini diberikan untuk melengkapi persyaratan :</p>
-        <p style="text-align: center;"><b>{{ $keperluan }}</b></p>
+        <p style="text-align: center;"><b>{{ $surat->keperluan }}</b></p>
 
         <p>Demikian surat keterangan ini dibuat dengan sebenarnya untuk dapat dipergunakan sebagaimana mestinya.</p>
     </div>
 
     <div class="ttd">
         <p>Dikeluarkan di : Kumantan</p>
-        <p>Pada tanggal : {{ $tanggal_keluar }}</p>
+        <p>Pada tanggal : {{ $surat->tanggal_keluar }}</p>
         <p style="margin-top: 20px;">KEPALA DESA KUMANTAN</p>
-        <br><br><br>
+        <br>
+        @if($surat->qr_code)
+            <div style="margin-top: 10px;">
+                <img src="{{ public_path($surat->qr_code) }}" width="100">
+            </div>
+        @endif
         <p><b>MASRI DALMI, S.SOS</b></p>
+
+
     </div>
 
 </body>

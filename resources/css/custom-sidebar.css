@@ -1,0 +1,57 @@
+/* === SIDEBAR TETAP DIAM === */
+.sidebar {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    width: 224px;
+    height: 100vh;
+    overflow-y: auto;
+    background-color: #343a40;
+    z-index: 1030;
+    border-right: 1px solid rgba(255,255,255,0.1);
+}
+
+/* === NAVBAR TETAP DI ATAS === */
+.navbar {
+    position: fixed !important;
+    top: 0;
+    left: 224px; /* sesuaikan dengan lebar sidebar */
+    right: 0;
+    z-index: 1029; /* sedikit di bawah sidebar biar dropdown aman */
+    height: 64px; /* tinggi navbar */
+}
+
+/* === WRAPPER KONTEN === */
+#content-wrapper {
+    margin-left: 224px; /* biar gak ketimpa sidebar */
+    margin-top: 64px;   /* biar gak ketimpa navbar */
+    background-color: #f8f9fc;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* === KONTEN UTAMA BISA DISCROLL === */
+#content {
+    overflow-y: auto;
+    height: calc(100vh - 64px); /* sisa tinggi di bawah navbar */
+    padding: 20px;
+}
+
+/* Tambahan efek hover sidebar */
+.sidebar .nav-link {
+    border-radius: 0.45rem;
+    padding: 0.6rem 1rem;
+    margin: 0.1rem 0.5rem;
+    transition: all 0.2s ease-in-out;
+}
+
+.sidebar .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.15);
+}
+
+.sidebar .nav-item.active .nav-link {
+    background-color: rgba(255, 255, 255, 0.08);
+    box-shadow: inset 0 0 10px rgba(255,255,255,0.2);
+    font-weight: 600;
+}

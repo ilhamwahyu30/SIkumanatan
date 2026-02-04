@@ -18,7 +18,7 @@
     <meta property="og:type" content="article" />
 
     <!-- Website Title -->
-    <title>@yield('title', 'Tivo - SaaS App HTML Landing Page Template')</title>
+    <title>@yield('title', 'Selamat Datang Di Pelayanan E-Surat')</title>
 
     <!-- Styles -->
     <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700&display=swap&subset=latin-ext" rel="stylesheet">
@@ -29,6 +29,7 @@
     <link href="{{ asset('fn/css/styles.css') }}" rel="stylesheet">
     
     <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {

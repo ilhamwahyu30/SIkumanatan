@@ -29,10 +29,10 @@
                     <a class="nav-link page-scroll" href="{{ url('/#layanan')}}">LAYANAN E-SURAT</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link page-scroll" href="{{ url('/#features')}}">PROFILE</a>
+                    <a class="nav-link page-scroll" href="{{ url('/#details')}}">SEJARAH DESA</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link page-scroll" href="{{ url('/#details')}}">DETAILS</a>
+                    <a class="nav-link page-scroll" href="{{ url('/#features')}}">VISI/MISI</a>
                 </li>
             </ul>
 
@@ -44,7 +44,7 @@
                                 Hy, {{ Auth::user()->name }}
                             </a>
                             <div class="dropdown-menu dropdown-menu-right shadow rounded w-100">
-                                <a class="dropdown-item" href="#">
+                                <a class="dropdown-item" href="{{ route('user.setting') }}">
                                     <i class="fas fa-cog mr-2"></i> Setting
                                 </a>
                                 <div class="dropdown-divider"></div>

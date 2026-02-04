@@ -19,8 +19,10 @@
 
     <!-- Custom styles for this template-->
     <link href="{{asset('tmp/css/sb-admin-2.min.css')}}" rel="stylesheet">
+    <link href="{{ asset('css/custom-sidebar.css') }}" rel="stylesheet">
     <!-- Favicon  -->
     <link rel="icon" href="{{asset('fn/images/logokampar.png')}}">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
 </head>
 
 <body id="page-top">
@@ -53,7 +55,7 @@
             <footer class="sticky-footer bg-white">
                 <div class="container my-auto">
                     <div class="copyright text-center my-auto">
-                        <span>Copyright &copy; Your Website 2021</span>
+                        <span>Copyright &copy; 2025 Desa Kumantan</span>
                     </div>
                 </div>
             </footer>
@@ -97,6 +99,8 @@
     <!-- Bootstrap core JavaScript-->
     <script src="{{asset('tmp/vendor/jquery/jquery.min.js')}}"></script>
     <script src="{{asset('tmp/vendor/bootstrap/js/bootstrap.bundle.min.js')}}"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 
     <!-- Core plugin JavaScript-->
     <script src="{{asset('tmp/vendor/jquery-easing/jquery.easing.min.js')}}"></script>

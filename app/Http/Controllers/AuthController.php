@@ -114,7 +114,6 @@ class AuthController extends Controller
         }
     }
 
-
     // Login
     public function login(Request $request)
     {
@@ -145,6 +144,12 @@ class AuthController extends Controller
         if ($data->status === 'ditolak') {
             return back()->withErrors([
                 'credential' => 'Maaf akun Anda ditolak. Alasan: ' . $data->alasan_tolak . ' Silakan registrasi ulang.'
+            ])->withInput();
+        }
+
+        if ($data->status !== 'aktif') {
+            return back()->withErrors([
+                'credential' => 'Akun Anda belum diverifikasi oleh admin. Mohon tunggu verifikasi.'
             ])->withInput();
         }
 

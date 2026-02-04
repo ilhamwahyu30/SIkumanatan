@@ -8,7 +8,7 @@
                 style="max-width: 70%; height: auto; display: block; margin: 0 auto;">
         </a>
         <h2 class="deskripsi-desa"
-            style="font-size: 32px; font-weight: bold; color: #000000; text-align: center; margin: 20px 0; font-family: 'Arial', sans-serif;">
+            style="font-size: 32px; font-weight: bold; color: #2c3e50; text-align: center; margin: 20px 0; font-family: 'Arial', sans-serif;">
             DESA KUMANTAN
         </h2>
 
@@ -28,10 +28,10 @@
                     <a class="nav-link page-scroll" href="#layanan">LAYANAN E-SURAT</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link page-scroll" href="#features">PROFILE</a>
+                    <a class="nav-link page-scroll" href="#details">SEJARAH DESA</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link page-scroll" href="#details">DETAILS</a>
+                    <a class="nav-link page-scroll" href="#features">VISI/MISI</a>
                 </li>
             </ul>
 
@@ -43,7 +43,7 @@
                                 Hy, {{ Auth::user()->name }}
                             </a>
                             <div class="dropdown-menu dropdown-menu-right shadow rounded w-100">
-                                <a class="dropdown-item" href="#">
+                                <a class="dropdown-item" href="{{ route('user.setting') }}">
                                     <i class="fas fa-cog mr-2"></i> Setting
                                 </a>
                                 <div class="dropdown-divider"></div>

@@ -119,19 +119,21 @@ class UserController extends Controller
             'jenis_kelamin' => 'nullable|in:Laki-laki,Perempuan',
             'tempat_lahir' => 'nullable|string|max:100',
             'tanggal_lahir' => 'nullable|date',
-            'agama' => 'nullable|string|max:50',
+            'agama' => 'nullable|in:Islam,Kristen,Katolik,Hindu,Buddha,Konghucu,Lainnya',
             'pendidikan' => 'nullable|string|max:100',
             'jenis_pekerjaan' => 'nullable|string|max:100',
             'photo_ktp' => 'nullable|image|mimes:jpg,jpeg,png|max:2048',
-            'password' => 'nullable|string|min:8|confirmed',
+            'password' => 'nullable|string|min:8',
         ]);
 
-        $data = $request->except(['password', 'password_confirmation', 'photo_ktp']);
+        $data = $request->except(['password', 'photo_ktp']);
 
+        // Kalau ada password baru
         if ($request->filled('password')) {
             $data['password'] = bcrypt($request->password);
         }
 
+        // Kalau ada upload KTP baru
         if ($request->hasFile('photo_ktp')) {
             if ($user->photo_ktp && Storage::disk('public')->exists($user->photo_ktp)) {
                 Storage::disk('public')->delete($user->photo_ktp);
@@ -143,6 +145,7 @@ class UserController extends Controller
 
         return redirect()->route('users.index')->with('success', 'Data user berhasil diperbarui!');
     }
+
 
     public function destroy($id)
     {

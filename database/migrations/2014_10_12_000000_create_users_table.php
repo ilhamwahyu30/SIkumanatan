@@ -30,7 +30,6 @@ return new class extends Migration
             //tabel status ada di tabel verifikasi ya
             $table->string('password'); // untuk login
 
-
             $table->rememberToken();
             $table->timestamps();
         });
